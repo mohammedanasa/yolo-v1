@@ -1,0 +1,6 @@
+data/
+samples/
+runs/
+output/
+.lightning_studio/
+voc/
